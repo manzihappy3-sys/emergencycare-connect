@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-light text-ink antialiased dark:bg-navy-950 dark:text-slate-100;
+  }
+}
+
+@layer utilities {
+  .card-surface {
+    @apply bg-white dark:bg-navy-800 rounded-2xl border border-slate-200/80 dark:border-navy-700 shadow-card dark:shadow-card-dark;
+  }
+}
